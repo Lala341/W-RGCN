@@ -150,10 +150,10 @@ Results are provided for four GEO datasets:
 
 | Dataset | Task | Patients | Disease |
 |---------|------|----------|---------|
-| GSE40012 | binary | 75 | MS |
-| GSE54514 | binary | 53 | SLE |
-| GSE65391 | binary | 208 | paediatric SLE |
-| GSE65682 | multi-label | 802 | sepsis (ICU) |
+| Onto-Omics-GSE40012 | binary | 75 | MS |
+| Onto-Omics-GSE54514 | binary | 53 | SLE |
+| Onto-Omics-GSE65391 | binary | 208 | paediatric SLE |
+| Onto-Omics-GSE65682 | multi-label | 802 | sepsis (ICU) |
 
 ## Citation
 
